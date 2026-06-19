@@ -31,14 +31,10 @@ The goal of this project was to improve my understanding of:
 * Responsive web design
 * UI recreation and attention to detail
 
-## Live Demo
-
-Add your GitHub Pages link here.
-
 ## Disclaimer
 
 This project is created for educational and portfolio purposes only. Amazon trademarks, logos, and branding belong to Amazon.com, Inc.
 
 ## Author
 
-Your Name
+Zahra Batool
